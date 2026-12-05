@@ -36,7 +36,7 @@ export const TERMS_OF_USE_DOC: LegalDocument = {
                 'You may create an account and sign in using Email & Password (with 6-digit email verification), Google Sign-In (Android & iOS), or Sign in with Apple (iOS).',
                 'You are responsible for keeping your credentials and device access secure and for all activity conducted through your account.',
                 'Skolarix may send security notifications (such as new-device login alerts) and invalidate prior sessions when your password is changed.',
-                'You may request permanent deletion of your account and associated data at any time through our account deletion page (https://www.skolarix.app/del-acct) or by emailing app.skolarix@gmail.com.',
+                'You may request permanent deletion of your account and associated data at any time through our account deletion page (https://www.skolarix.app/del-acct) or by emailing support@mail.skolarix.app.',
                 'We reserve the right to suspend or terminate accounts that abuse the platform, bypass rate/plan limits, or violate these Terms.',
             ],
         },
@@ -96,7 +96,7 @@ export const TERMS_OF_USE_DOC: LegalDocument = {
             id: 'changes-and-contact',
             title: '9. Changes & Contact',
             intro:
-                'We may update these Terms of Use as Skolarix evolves. Updated terms will appear on this page with a revised update date, and continued use of Skolarix constitutes acceptance. Questions? Contact us at app.skolarix@gmail.com.',
+                'We may update these Terms of Use as Skolarix evolves. Updated terms will appear on this page with a revised update date, and continued use of Skolarix constitutes acceptance. Questions? Contact us at support@mail.skolarix.app.',
         },
     ],
 };
@@ -164,7 +164,7 @@ export const SUBSCRIPTION_POLICY_DOC: LegalDocument = {
             bullets: [
                 'You may cancel your subscription at any time without penalty.',
                 'Mobile subscriptions (Apple App Store / Google Play) must be canceled in your Apple ID or Google Play subscription settings.',
-                'Web subscriptions (Paystack) can be canceled using your Paystack subscription management link or by contacting app.skolarix@gmail.com prior to your next billing date.',
+                'Web subscriptions (Paystack) can be canceled using your Paystack subscription management link or by contacting support@mail.skolarix.app prior to your next billing date.',
                 'Cancellation stops future billing and takes effect at the end of the current paid period; you retain Pro features until that period expires.',
                 'Fees for partial billing periods are non-refundable except where required by law. Refund requests for Apple App Store or Google Play charges are governed by Apple or Google Play refund policies.',
             ],
@@ -173,7 +173,7 @@ export const SUBSCRIPTION_POLICY_DOC: LegalDocument = {
             id: 'pricing-changes',
             title: '7. Quota & Pricing Updates',
             intro:
-                'Daily generation quotas reset daily to ensure fair and fast availability for all learners. We reserve the right to adjust plan quotas or subscription pricing; any subscription price change applies starting on the next billing cycle after advance notice. Billing support: app.skolarix@gmail.com.',
+                'Daily generation quotas reset daily to ensure fair and fast availability for all learners. We reserve the right to adjust plan quotas or subscription pricing; any subscription price change applies starting on the next billing cycle after advance notice. Billing support: support@mail.skolarix.app.',
         },
     ],
 };
@@ -246,7 +246,7 @@ export const PRIVACY_POLICY_DOC: LegalDocument = {
             id: 'contact',
             title: '6. Contact Us',
             intro:
-                'If you have questions or concerns about this Privacy Policy or how VictorIbk Labs handles your data, contact us at app.skolarix@gmail.com.',
+                'If you have questions or concerns about this Privacy Policy or how VictorIbk Labs handles your data, contact us at support@mail.skolarix.app.',
         },
     ],
 };

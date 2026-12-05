@@ -33,8 +33,8 @@ const FAQ = () => {
                         <Header>Frequently asked</Header>
                         <Text variant='soft' className='text-sm mt-4 leading-relaxed'>
                             Still need help?{' '}
-                            <a href='mailto:app.skolarix@gmail.com' className='underline underline-offset-2 font-medium' style={{ color: colors.primary }}>
-                                app.skolarix@gmail.com
+                            <a href='mailto:support@mail.skolarix.app' className='underline underline-offset-2 font-medium' style={{ color: colors.primary }}>
+                                support@mail.skolarix.app
                             </a>{' '}
                             or visit our{' '}
                             <Link to='/support' className='underline underline-offset-2 font-medium' style={{ color: colors.primary }}>

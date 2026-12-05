@@ -339,11 +339,11 @@ export const DeleteAccountPage: React.FC = () => {
                     <p className="mt-5 text-xs md:text-sm" style={{ color: colors.textSoft }}>
                         Questions? Email us at{' '}
                         <a
-                            href="mailto:app.skolarix@gmail.com"
+                            href="mailto:support@mail.skolarix.app"
                             className="underline underline-offset-2 font-medium"
                             style={{ color: colors.text }}
                         >
-                            app.skolarix@gmail.com
+                            support@mail.skolarix.app
                         </a>
                     </p>
                 </section>

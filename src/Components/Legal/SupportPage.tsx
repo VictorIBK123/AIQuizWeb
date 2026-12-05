@@ -223,12 +223,12 @@ export const SupportPage: React.FC = () => {
                         </div>
 
                         <a
-                            href="mailto:app.skolarix@gmail.com?subject=Skolarix%20Support%20Request"
+                            href="mailto:support@mail.skolarix.app?subject=Skolarix%20Support%20Request"
                             className="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-xl font-semibold text-sm text-white transition-opacity hover:opacity-90"
                             style={{ backgroundColor: colors.primary }}
                         >
                             <Mail size={16} />
-                            app.skolarix@gmail.com
+                            support@mail.skolarix.app
                         </a>
                     </div>
 
