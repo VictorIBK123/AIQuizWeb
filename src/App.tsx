@@ -2,6 +2,7 @@ import './App.css'
 import { useContext, useEffect, useState } from 'react';
 import { BrowserRouter, Navigate, Routes, Route } from 'react-router-dom';
 import JoinQuizPage from './Components/JoinQuizPage';
+import OpenAppPage from './Components/OpenAppPage';
 import LegalPage from './Components/Legal/LegalPage';
 import DeleteAccountPage from './Components/Legal/DeleteAccountPage';
 import SupportPage from './Components/Legal/SupportPage';
@@ -355,6 +356,8 @@ function App() {
           <Routes>
             <Route path="/join/:code" element={<JoinQuizPage />} />
             <Route path="/join" element={<JoinQuizPage />} />
+            <Route path="/open" element={<OpenAppPage />} />
+            <Route path="/download" element={<OpenAppPage storeOnly />} />
             <Route path="/legal" element={<Navigate to="/legal/terms-of-use" replace />} />
             <Route path="/legal/terms-of-use" element={<LegalPage docType="terms-of-use" />} />
             <Route path="/legal/terms-and-conditions" element={<Navigate to="/legal/terms-of-use" replace />} />

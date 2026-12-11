@@ -26,7 +26,7 @@ const plans = [
     {
         name: 'Free', price: '₦0', period: '/ forever', desc: 'Everything you need to start turning topics and notes into quizzes every day.',
         features: [
-            'Daily AI quizzes from topics, keywords & pasted notes',
+            'Daily AI quizzes from topics, keywords, pasted notes & photos/images',
             'Multiple Choice, True/False & AI-graded Theory questions',
             'Up to 2 Strict Mode quizzes per day',
             'Up to 3 active Shared Quizzes (up to 10 submissions/quiz)',
@@ -36,10 +36,10 @@ const plans = [
         cta: 'Get started free', featured: false,
     },
     {
-        name: 'Pro', price: '₦1,500', period: '/ month', desc: 'Higher limits, file & photo uploads, unlimited Strict Mode, and full analytics.',
+        name: 'Pro', price: '₦1,500', period: '/ month', desc: 'Higher limits, PDF & DOCX uploads, unlimited Strict Mode, and full analytics.',
         features: [
             'Increased daily quiz generations & priority access',
-            'Upload PDF, DOCX documents & photos/images',
+            'Upload PDF & DOCX documents',
             'Unlimited Strict Mode & unlimited quiz retakes',
             'Unlimited Saved Quizzes & unlimited Quiz History with search & filters',
             'Unlimited Shared Quizzes, unlimited participant responses & PDF/CSV exports',
